@@ -2,7 +2,7 @@ class Reaforge < Formula
   desc "Static, evidence-led APK understanding MCP server"
   homepage "https://github.com/Mohammedsayeed-builder/REAforge"
   url "https://github.com/Mohammedsayeed-builder/REAforge/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "7231563726256a1bd03a5a651e186e88bfa875e8af6c6182e58bff7fca227aec"
+  sha256 "076d8b139ed37902015f734ee347664f46d7997f86b033fa0450d9055f5e7fa8"
   license "MIT"
 
   depends_on "node"
